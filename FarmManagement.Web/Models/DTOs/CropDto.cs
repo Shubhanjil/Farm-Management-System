@@ -12,7 +12,6 @@ public class CropDto
     public DateTime ExpectedHarvestDate { get; set; }
     public string? Status { get; set; }
 
-
     public int FieldId { get; set; }
     public string? FieldName { get; set; }
 }
